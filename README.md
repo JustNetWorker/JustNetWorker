@@ -22,7 +22,14 @@
 
 Hey, I'm **JustNetWorker**. I like building useful software, experimenting with self-hosted systems, and exploring how things work under the hood.
 
-**Toolbox:** `Python` · `JavaScript` · `HTML/CSS` · `Linux` · `Git` · `Docker` · `Proxmox`
+## Toolbox
+
+<img src="./assets/skills.png" alt="Skills: Figma, React, Next.js, TypeScript, Node.js, Convex, Python, FastAPI, Electron, Docker, Prefect, HTML, CSS, JavaScript, C#, Git, Proxmox" width="100%">
+
+<img src="./assets/ai-tools.png" alt="AI tools: Codex, Claude, Pi, Custom harnesses" width="100%">
+
+<img src="./assets/familiar-with.png" alt="Familiar with: Linux, C++, Rust, PHP, Swift, Tauri, Capacitor, MCP" width="100%">
+
 
 <details>
 <summary>Коротко по-русски</summary>
