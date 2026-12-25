@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://github.com/JustNetWorker"><img src="./assets/profile.png" alt="JustNetWorker — developer profile, featuring Orbit Web" width="100%"></a>
+</div>
 
-<!--
-**JustNetWorker/JustNetWorker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/JustNetWorker/Orbit"><strong>View Orbit Web</strong></a>
+  ·
+  <a href="https://github.com/JustNetWorker/Orbit/releases">Downloads & demo</a>
+  ·
+  <a href="#about">About</a>
+</p>
 
-Here are some ideas to get you started:
+## My library
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Featured project | Details |
+| --- | --- |
+| [**Orbit Web**](https://github.com/JustNetWorker/Orbit) | Open-source Proxmox VE dashboard. Custom themes, resource history, native login, diagnostics, and offline demo. |
+
+**Public beta · MIT · English / Russian**
+
+## About
+
+Hey, I'm **JustNetWorker**. I like building useful software, experimenting with self-hosted systems, and exploring how things work under the hood.
+
+**Toolbox:** `Python` · `JavaScript` · `HTML/CSS` · `Linux` · `Git` · `Docker` · `Proxmox`
+
+<details>
+<summary>Коротко по-русски</summary>
+
+Люблю создавать полезное ПО, экспериментировать с self-hosted сервисами и разбираться во внутреннем устройстве систем. Сейчас развиваю Orbit Web.
+</details>
+
+<p align="center"><sub>Always learning. Always building.</sub></p>
